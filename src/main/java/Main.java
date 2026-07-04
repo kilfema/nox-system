@@ -12,7 +12,7 @@
 
   public static void main(String[] args) {
 
-   List<Capture> allCaptures = service.getCapturesWithText("noxa");
+   List<Capture> allCaptures = service.getCapturesWithText("Primera");
 
    for (Capture c : allCaptures) {
     System.out.print(c.getId());

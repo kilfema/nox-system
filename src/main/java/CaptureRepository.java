@@ -8,8 +8,6 @@ import java.util.List;
 
 public class CaptureRepository {
 
-    private static DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd/MM/yyyy HH:mm");
-
     public List<Capture> findAll() {
 
         List<Capture> captures = new ArrayList<>();
