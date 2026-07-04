@@ -1,0 +1,15 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+out/
+
+# Maven / compilación
+target/
+*.class
+
+# Logs
+*.log
+
+# Variables locales / secretos
+.env
+
